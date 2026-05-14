@@ -114,6 +114,40 @@ npm test
 
 The included backend tests cover validation, create, update, toggle, delete, and 404 behavior.
 
+## Deploy Frontend to GitHub Pages
+
+GitHub Pages can host the React frontend only. The Express API and SQLite database still need a backend host such as Render, Railway, or another Node-capable service.
+
+1. Host the backend somewhere and copy its API base URL, for example:
+
+   ```text
+   https://your-backend.example.com/api
+   ```
+
+2. In GitHub, open the repository settings:
+
+   ```text
+   Settings > Secrets and variables > Actions > Variables
+   ```
+
+3. Add a repository variable:
+
+   ```text
+   VITE_API_BASE_URL=https://your-backend.example.com/api
+   ```
+
+4. Enable GitHub Pages:
+
+   ```text
+   Settings > Pages > Source > GitHub Actions
+   ```
+
+5. Push to `main`. The workflow deploys the frontend to:
+
+   ```text
+   https://moon145-iut.github.io/task_assess/
+   ```
+
 ## Assignment compliance checklist
 
 - Real database persistence: SQLite, not localStorage or in-memory arrays.

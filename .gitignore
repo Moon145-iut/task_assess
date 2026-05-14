@@ -1,0 +1,10 @@
+node_modules/
+.claude/
+build/
+dist/
+coverage/
+backend/data/*.sqlite
+.DS_Store
+*.log
+.env*
+!.env.example
